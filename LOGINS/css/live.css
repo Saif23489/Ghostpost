@@ -1,0 +1,167 @@
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #f0f2f5;
+  margin: 0;
+  padding: 20px;
+  color: #333;
+}
+
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  background-color: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+  color: #6a5acd;
+  text-align: center;
+}
+
+.room-status {
+  text-align: center;
+  font-weight: bold;
+  margin: 10px 0;
+  color: #6a5acd;
+}
+
+.room-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+  justify-content: center;
+}
+
+.room-input {
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  flex-grow: 1;
+  max-width: 300px;
+}
+
+.btn {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.2s;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.create-btn {
+  background-color: #6a5acd;
+  color: white;
+}
+
+.join-btn {
+  background-color: #4CAF50;
+  color: white;
+}
+
+.quit-btn {
+  background-color: #f44336;
+  color: white;
+}
+
+.mute-btn {
+  background-color: #ff9800;
+  color: white;
+}
+
+.mute-icon {
+  width: 20px;
+  height: 20px;
+  vertical-align: middle;
+}
+
+.ghost-link {
+  display: block;
+  text-align: center;
+  margin: 20px 0;
+}
+
+.ghost-img {
+    width: 60px;
+    height: 60px;
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    transition: transform 0.3s;
+}
+
+.ghost-img:hover {
+  transform: scale(1.1);
+}
+
+.admin-controls {
+  display: none;
+  background-color: #f8f9fa;
+  padding: 15px;
+  border-radius: 8px;
+  margin: 20px 0;
+  border: 1px solid #ddd;
+}
+
+.admin-controls h3 {
+  margin-top: 0;
+  color: #6a5acd;
+  text-align: center;
+}
+
+.participants-list {
+  margin-top: 10px;
+}
+
+.participant {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px;
+  margin: 8px 0;
+  background-color: white;
+  border-radius: 5px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.participant-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.participant-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.participant-actions button {
+  padding: 5px 10px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.mute-participant-btn {
+  background-color: #ff9800;
+  color: white;
+}
+
+.kick-participant-btn {
+  background-color: #f44336;
+  color: white;
+}
+
+.remote-audio {
+  width: 100%;
+  margin-top: 10px;
+}

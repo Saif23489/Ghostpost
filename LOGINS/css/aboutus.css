@@ -1,0 +1,79 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f4f6f9;
+  color: #333;
+}
+
+header {
+  background: #4f6479;
+  color: white;
+  padding: 20px 0;
+  text-align: center;
+}
+
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 40px 20px;
+  gap: 20px;
+}
+
+.profile-box {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  max-width: 400px;
+  width: 100%;
+  padding: 25px;
+  box-sizing: border-box;
+  transition: transform 0.3s;
+}
+
+.profile-box:hover {
+  transform: translateY(-5px);
+}
+
+.profile-box h2 {
+  margin-top: 0;
+  color: #2c3e50;
+}
+
+.contact {
+  margin-top: 15px;
+}
+
+.contact p {
+  margin: 5px 0;
+}
+
+a {
+  color: #3498db;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+#backtohomepage {
+  position: absolute;
+  left: 20px;
+  top: 9%;
+  transform: translateY(-50%);
+  background-color: #ffffff;
+  color: #2c3e50;
+  border: none;
+  padding: 10px 16px;
+  font-size: 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+  transition: background-color 0.3s ease;
+}
+
+#backtohomepage:hover {
+  background-color: #ecf0f1;
+}

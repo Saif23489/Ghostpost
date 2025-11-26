@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ghost Live Room</title>
+  <link rel="stylesheet" href="../css/live.css">
+</head>
+<body>
+  <div class="container">
+    <h1>🎙 Ghost Live Room</h1>
+    <p id="participantCount">👥 People in room: 0</p>
+    <p id="roomStatus" class="room-status"></p>
+
+    <div class="room-controls">
+      <input type="text" id="roomIdInput" placeholder="Enter or create room ID" class="room-input">
+      <button id="createRoom" class="btn create-btn">Create Room</button>
+      <button id="joinRoom" class="btn join-btn">Join Room</button>
+      <button id="quitRoom" class="btn quit-btn">Quit Room</button>
+      <button id="toggleMute" class="btn mute-btn">
+        <img id="muteIcon" src="../img/micro.png" alt="Mute" class="mute-icon">
+      </button>
+    </div>
+
+    <a href="../html/post.html" target="_blank" class="ghost-link">
+      <img src="../img/ghost.png" alt="Ghost" class="ghost-img">
+    </a>
+
+    <!-- Admin controls -->
+    <div id="adminControls" class="admin-controls">
+      <h3>👑 Admin Controls</h3>
+      <div id="participantsList" class="participants-list"></div>
+    </div>
+
+    <h2>🔊 Remote Audio</h2>
+    <audio id="remoteAudio" autoplay controls playsinline class="remote-audio"></audio>
+  </div>
+
+  <script type="module" src="../js/live.js"></script>
+</body>
+</html>
